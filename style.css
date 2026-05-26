@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+
+/* CARD */
+.card {
+    width: 300px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* DESAFIO 1 - subir no hover */
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* IMAGEM */
+.card img {
+    width: 100%;
+    display: block;
+}
+
+/* BADGE (SELO) */
+/* DESAFIO 2 - animação pulse */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    animation: pulse 1s infinite;
+}
+
+/* ANIMAÇÃO PULSE */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* INFO */
+.info {
+    padding: 15px;
+}
+
+/* DESAFIO 3 - texto desliza */
+.titulo {
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .titulo {
+    transform: translateX(5px);
+}
+
+/* PREÇO */
+.preco {
+    margin: 10px 0;
+}
+
+.antigo {
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 10px;
+}
+
+.novo {
+    color: green;
+    font-weight: bold;
+}
+
+/* BOTÃO */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #007BFF;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/* efeito suave no hover */
+button:hover {
+    background: #0056b3;
+}
